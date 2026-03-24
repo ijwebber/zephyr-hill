@@ -14,8 +14,14 @@ import imgSettleDown from './wont-settle-down.jpg';
 import imgNeonNights from './neon-nights.jpg';
 import imgBreathe from './Breathe.png'
 import imgYellowLines from './yellow-lines.jpg'
+import imgLeftInTheDeck from './leftInTheDeck.jpg';
+import imgNotEvenLittleBit from './notEvenJustALittleBit.jpeg';
+import imgSignificance from './significance.jpg';
 
 const images = [
+    {image: imgNotEvenLittleBit, embed: '0e1hrvR54hs1qdh5htSMmo' },
+    {image: imgLeftInTheDeck, embed: '4ZVOUOWfIMTjIvsjpXnMyy'},
+    {image: imgSignificance, embed: '6JuidbsodUU5EeKJhrQw39'},
     {image: imgYellowLines, embed: '4PKdMmRRVHtlVwFqgPpW79'},
     {image: imgBreathe, embed: '3RtLpaU0a4zegliweJGWPZ'},
     {image: imgNeonNights , embed: '524TMqXYsL0QoZ3eV8iyhl' },
