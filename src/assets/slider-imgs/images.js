@@ -17,8 +17,10 @@ import imgYellowLines from './yellow-lines.jpg'
 import imgLeftInTheDeck from './leftInTheDeck.jpg';
 import imgNotEvenLittleBit from './notEvenJustALittleBit.jpeg';
 import imgSignificance from './significance.jpg';
+import imgSYBRemix from './SYBRemix.jpg';
 
 const images = [
+    {image: imgSYBRemix, embed: '6EFerYvrPpLUlmKg5Fe7YD'},
     {image: imgNotEvenLittleBit, embed: '0e1hrvR54hs1qdh5htSMmo' },
     {image: imgLeftInTheDeck, embed: '4ZVOUOWfIMTjIvsjpXnMyy'},
     {image: imgSignificance, embed: '6JuidbsodUU5EeKJhrQw39'},
