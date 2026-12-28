@@ -1,6 +1,6 @@
 import React from 'react';
 import './Reviews.css';
-import imgCollab from '../../assets/review-imgs/everycollab.png'
+import imgCollab from '../../assets/review-imgs/everycollab.webp'
 import imgClearwave from '../../assets/review-imgs/clearwave.jpg'
 import imgBMG from '../../assets/review-imgs/bmg.png'
 
