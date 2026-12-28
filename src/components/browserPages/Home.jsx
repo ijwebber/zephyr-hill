@@ -3,7 +3,7 @@ import React from 'react';
 import imgLogo from '../../assets/home-imgs/ZHMLogo.png';
 import imgSoundBetter from '../../assets/home-imgs/SoundBetter.svg';
 // import sliderImages from '../../assets/slider-imgs/images';
-import imgSongHouse from '../../assets/home-imgs/songhouse.png';
+import imgSongHouse from '../../assets/home-imgs/songhouse.webp';
 
 function Home(props) {
     const navbarOptions = ["MUSIC", "REVIEWS", "CONTACT", "BLOG"]

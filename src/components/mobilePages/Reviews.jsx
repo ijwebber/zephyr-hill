@@ -1,6 +1,6 @@
 import React from 'react';
 import './Reviews.css';
-import imgCollab from '../../assets/review-imgs/everycollab.png'
+import imgCollab from '../../assets/review-imgs/everycollab.webp'
 
 import { Carousel } from 'react-responsive-carousel';
 import "react-responsive-carousel/lib/styles/carousel.min.css";
