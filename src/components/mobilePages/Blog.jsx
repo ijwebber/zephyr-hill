@@ -20,7 +20,6 @@ function Blog() {
         profileurl: "",
       });
     const [items, setItems] = useState([]);
-    const [error, setError] = useState(null);
 
     const mediumURL = "https://api.rss2json.com/v1/api.json?rss_url=https://medium.com/feed/@zephyrhillmusic";
     useEffect(() => {
@@ -34,10 +33,9 @@ function Blog() {
             setProfile(profile => {return {...profile, ptitle: title, profileurl: profileLink, avtar: avatar,}});
             setItems(res)
       }).catch((e) => {
-        setError(e.toJSON())
-        console.log(error);
+        console.log(e);
       });
-    }, [error])
+    }, [])
 
     return (
         <div className="mobileBlog">
